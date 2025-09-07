@@ -1,0 +1,24 @@
+<template>
+  <div class="slds-p-around_medium">
+    <h2 class="slds-text-heading_medium slds-m-bottom_medium">
+      Account Finder
+    </h2>
+
+    <lightning-input
+      type="number"
+      label="Annual Revenue"
+      formatter="currency"
+      value={annualRevenue}
+      onchange={handleChange}
+    >
+    </lightning-input>
+
+    <div class="slds-m-bottom_medium">
+      <p class="slds-text-body_regular">
+        <strong>Current Value:</strong> {annualRevenue}
+      </p>
+    </div>
+
+    <lightning-button label="Reset" onclick={reset}> </lightning-button>
+  </div>
+</template>
